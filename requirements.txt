@@ -1,0 +1,19 @@
+# LLM
+google-genai
+
+# Embedding
+sentence-transformers
+
+# Vector database
+chromadb
+
+# GUI
+PySide6
+
+# Env variables
+python-dotenv
+
+# Test
+pytest
+pytest-qt
+pytest-mock

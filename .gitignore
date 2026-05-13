@@ -1,0 +1,42 @@
+# Virtuális környezet
+env/
+venv/
+.venv/
+
+# API kulcsok
+.env
+
+# ChromaDB adatok
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode
+.vscode/
+
+# Pytest
+.pytest_cache/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logok
+*.log
+
+# Embedding cache
+data/embedder_cache.pkl
+data/embedder_cache.pkl.meta
+
+# Backup
+data/backups/
+start.bat
